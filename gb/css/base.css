@@ -815,11 +815,24 @@ form .stamp
 }
 
 /* مهر شرکت حمل و نقل (دایره‌ای) - بالای برچسب «مهر و امضاء شرکت» */
+#stamp_company,
+#stamp_company_2
+{
+  width: 180px;
+}
+
+/* نسخهٔ بالا: روی ضربدر زیر «مهر و امضاء شرکت» (بخش اول) */
 #stamp_company
 {
-  left: 30px;
-  top: 410px;
-  width: 180px;
+  left: 48px;
+  top: 572px;
+}
+
+/* نسخهٔ پایین: روی ضربدر زیر «مهر و امضاء شرکت» (صورت حساب) */
+#stamp_company_2
+{
+  left: 48px;
+  top: 1127px;
 }
 
 /* مهر مدیر فنی (مستطیلی) - محل فلش: سمت چپ مشخصات راننده دوم */
@@ -841,103 +854,19 @@ form .stamp
   background: none !important;
 }
 
-/* ===== لیست بارنامه‌های ثبت‌شده (خارج از فرم) ===== */
-#bills
-{
-  width: 1030px;
-  max-width: 96vw;
-  margin: 24px auto 60px;
-  font-family: vazir, sans-serif;
-  direction: rtl;
-}
-
-#bills .bills-card
-{
-  background: #fff;
-  border-radius: 12px;
-  padding: 18px 20px;
-  color: #222;
-}
-
-#bills .bills-title
-{
-  font-weight: 700;
-  margin-bottom: 12px;
-}
-
-#bills input#bills_search
-{
-  position: static !important;
-  width: 100% !important;
-  height: auto !important;
-  margin: 0 0 8px 0 !important;
-  padding: 8px 12px !important;
-  border: 1px solid #bbb !important;
-  border-radius: 8px !important;
-  text-align: right !important;
-  font-family: vazir, sans-serif !important;
-  font-weight: normal !important;
-  line-height: normal !important;
-  direction: rtl;
-}
-
-#bills .bills-meta
-{
-  font-size: 13px;
-  color: #555;
-  margin-bottom: 8px;
-}
-
-#bills .bills-scroll
-{
-  max-height: 480px;
-  overflow: auto;
-  border: 1px solid #e3e3e3;
-  border-radius: 8px;
-}
-
-#bills .bills-table
-{
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 13px;
-}
-
-#bills .bills-table th,
-#bills .bills-table td
-{
-  padding: 7px 9px;
-  border-bottom: 1px solid #eee;
-  text-align: right;
-  vertical-align: middle;
-  white-space: nowrap;
-}
-
-#bills .bills-table thead th
-{
-  position: sticky;
-  top: 0;
-  background: #f4f0fa;
-  font-weight: 700;
-}
-
-#bills .bills-table td:nth-child(4)
-{
-  white-space: normal;
-  min-width: 160px;
-}
-
-#bills .bills-actions .btn
-{
-  margin-left: 4px;
-  font-family: vazir, sans-serif;
-  font-size: 12px;
-  padding: 3px 9px;
-}
-
-#bills .bills-empty
+/* لینک صفحهٔ لیست (زیر فرم؛ خارج از فرم، پس در PDF/JPG نمی‌آید) */
+.list-link-wrap
 {
   text-align: center;
-  color: #777;
-  padding: 18px 0 4px;
+  margin: 24px 0 60px;
+}
+
+.list-link-wrap .list-link
+{
+  display: inline-block;
+  color: #472183;
+  background: #fff;
+  border-radius: 8px;
+  padding: 8px 18px;
+  font-weight: 700;
 }

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>لیست بارنامه‌های ثبت‌شده</title>
+    <link rel="stylesheet" href="css/bills.css?v=1">
+    <script src="lib/jquery-3.7.0.min.js"></script>
+</head>
+<body>
+    <main class="bills-page">
+        <header class="bills-header">
+            <h1>بارنامه‌های ثبت‌شده</h1>
+            <a class="back-link" href="index.php">بازگشت به فرم</a>
+        </header>
+
+        <section class="bills-card">
+            <input type="search" id="bills_search" placeholder="جستجو: شماره، تاریخ، نام، کد ملی، پلاک، ...">
+            <div class="bills-meta"><span id="bills_count">0</span> مورد</div>
+
+            <div class="bills-scroll">
+                <table class="bills-table">
+                    <thead>
+                        <tr>
+                            <th>شماره بارنامه</th>
+                            <th>تاریخ</th>
+                            <th>ذخیره شده در</th>
+                            <th>توضیح</th>
+                            <th>عملیات</th>
+                        </tr>
+                    </thead>
+                    <tbody id="bills_body"></tbody>
+                </table>
+            </div>
+
+            <div class="bills-empty" id="bills_empty">بارنامه‌ای ذخیره نشده است.</div>
+            <div class="bills-empty" id="bills_nomatch" style="display:none">موردی با این جستجو پیدا نشد.</div>
+            <nav class="bills-pager" id="bills_pager"></nav>
+        </section>
+    </main>
+
+    <script src="js/bills.js?v=2"></script>
+    <script src="js/bills-list.js?v=1"></script>
+</body>
+</html>

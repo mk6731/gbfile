@@ -9,7 +9,7 @@ require "lib/jdf.php";
 
     <title>Bar name</title>
 
-    <link rel="stylesheet" href="css/base.css?v=41">
+    <link rel="stylesheet" href="css/base.css?v=42">
     <link rel="stylesheet" href="lib/bootstrap.rtl.min.css">
     <script src="lib/jquery-3.7.0.min.js"></script>
     <script src="lib/bootstrap.bundle.min.js"></script>
@@ -134,41 +134,23 @@ require "lib/jdf.php";
 
 
         <img class="stamp" id="stamp_company" src="media/stamps/company-seal.png?v=3" alt="">
+        <img class="stamp" id="stamp_company_2" src="media/stamps/company-seal.png?v=3" alt="">
         <img class="stamp" id="stamp_manager" src="media/stamps/manager-stamp.png?v=2" alt="">
 
     </form>
+    <div class="list-link-wrap">
+        <a class="list-link" href="bills.html">لیست بارنامه‌های ثبت‌شده</a>
+    </div>
+
     <div id="imageContainer">
     </div>
 
     <img id="logo" src="https://iran-barr.com/wp-content/uploads/2023/06/30-1.png">
 
-    <section id="bills">
-        <div class="bills-card">
-            <h5 class="bills-title">بارنامه‌های ثبت‌شده</h5>
-            <input type="search" id="bills_search" placeholder="جستجو: شماره، تاریخ، نام، کد ملی، پلاک، ...">
-            <div class="bills-meta"><span id="bills_count">0</span> مورد</div>
-            <div class="bills-scroll">
-                <table class="bills-table">
-                    <thead>
-                        <tr>
-                            <th>شماره بارنامه</th>
-                            <th>تاریخ</th>
-                            <th>ذخیره شده در</th>
-                            <th>توضیح</th>
-                            <th>عملیات</th>
-                        </tr>
-                    </thead>
-                    <tbody id="bills_body"></tbody>
-                </table>
-            </div>
-            <div class="bills-empty" id="bills_empty">بارنامه‌ای ذخیره نشده است.</div>
-        </div>
-    </section>
-
     <script src="js/base.js?v=33"></script>
-    <script src="js/bills.js?v=1"></script>
+    <script src="js/bills.js?v=2"></script>
 
-    <script src="js/export.js?v=1"></script>
+    <script src="js/export.js?v=2"></script>
 
 </body>
 </html>

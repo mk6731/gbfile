@@ -1,0 +1,119 @@
+/* صفحهٔ لیست بارنامه‌ها (مستقل از فرم) */
+* { box-sizing: border-box; }
+
+@font-face {
+  font-family: vazir;
+  src: url('../font/vazir/Vazirmatn-Regular.woff2') format('woff2');
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: vazir;
+  src: url('../font/vazir/Vazirmatn-Bold.woff2') format('woff2');
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+
+html, body {
+  margin: 0;
+  direction: rtl;
+  font-family: vazir, sans-serif;
+  background: #472183;
+  color: #222;
+}
+
+.bills-page {
+  width: 960px;
+  max-width: 96vw;
+  margin: 24px auto 60px;
+}
+
+.bills-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #fff;
+  margin-bottom: 14px;
+}
+.bills-header h1 { font-size: 22px; margin: 0; font-weight: 700; }
+
+.back-link, .list-link {
+  color: #472183;
+  background: #fff;
+  border-radius: 8px;
+  padding: 7px 14px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+}
+.back-link { color: #472183; }
+
+.bills-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 18px 20px;
+}
+
+#bills_search {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  font-family: vazir, sans-serif;
+  font-size: 14px;
+  text-align: right;
+  direction: rtl;
+  margin-bottom: 8px;
+}
+
+.bills-meta { font-size: 13px; color: #555; margin-bottom: 8px; }
+
+.bills-scroll {
+  border: 1px solid #e3e3e3;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+.bills-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.bills-table th, .bills-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #eee;
+  text-align: right;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+.bills-table thead th { background: #f4f0fa; font-weight: 700; }
+.bills-table td.desc { white-space: normal; min-width: 180px; }
+.bills-table td.actions { white-space: nowrap; }
+
+.bills-table .btn {
+  font-family: vazir, sans-serif;
+  font-size: 12px;
+  border-radius: 6px;
+  padding: 4px 10px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  margin-left: 4px;
+}
+.bills-table .btn-primary { background: #472183; color: #fff; }
+.bills-table .btn-danger { background: #fff; color: #b02a37; border-color: #b02a37; }
+
+.bills-empty { text-align: center; color: #777; padding: 18px 0 4px; }
+
+.bills-pager {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 14px;
+}
+.bills-pager .btn {
+  font-family: vazir, sans-serif;
+  font-size: 13px;
+  border-radius: 6px;
+  padding: 6px 14px;
+  border: 1px solid #472183;
+  background: #fff;
+  color: #472183;
+  cursor: pointer;
+}
+.bills-pager .btn:disabled { opacity: .4; cursor: default; }
+.pager-info { font-size: 13px; color: #333; }
