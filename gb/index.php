@@ -9,7 +9,7 @@ require "lib/jdf.php";
 
     <title>Bar name</title>
 
-    <link rel="stylesheet" href="css/base.css?v=40">
+    <link rel="stylesheet" href="css/base.css?v=41">
     <link rel="stylesheet" href="lib/bootstrap.rtl.min.css">
     <script src="lib/jquery-3.7.0.min.js"></script>
     <script src="lib/bootstrap.bundle.min.js"></script>
@@ -133,8 +133,8 @@ require "lib/jdf.php";
         <div id="jpg_btn"  class="btn btn-primary mb-5 px-3 ltr" onclick="jpg()">JPG دانلود نسخه</div>
 
 
-        <img class="stamp" id="stamp_company" src="media/stamps/company-seal.png" alt="">
-        <img class="stamp" id="stamp_manager" src="media/stamps/manager-stamp.png" alt="">
+        <img class="stamp" id="stamp_company" src="media/stamps/company-seal.png?v=2" alt="">
+        <img class="stamp" id="stamp_manager" src="media/stamps/manager-stamp.png?v=2" alt="">
 
     </form>
     <div id="imageContainer">
