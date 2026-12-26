@@ -133,7 +133,7 @@ require "lib/jdf.php";
         <div id="jpg_btn"  class="btn btn-primary mb-5 px-3 ltr" onclick="jpg()">JPG دانلود نسخه</div>
 
 
-        <img class="stamp" id="stamp_company" src="media/stamps/company-seal.png?v=2" alt="">
+        <img class="stamp" id="stamp_company" src="media/stamps/company-seal.png?v=3" alt="">
         <img class="stamp" id="stamp_manager" src="media/stamps/manager-stamp.png?v=2" alt="">
 
     </form>
