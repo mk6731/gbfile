@@ -9,7 +9,7 @@ require "lib/jdf.php";
 
     <title>Bar name</title>
 
-    <link rel="stylesheet" href="css/base.css?v=43">
+    <link rel="stylesheet" href="css/base.css?v=44">
     <link rel="stylesheet" href="lib/bootstrap.rtl.min.css">
     <script src="lib/jquery-3.7.0.min.js"></script>
     <script src="lib/bootstrap.bundle.min.js"></script>

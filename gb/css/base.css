@@ -782,6 +782,17 @@ form span
   width: 135px;
 }
 
+/* فیلدهای برجسته (کل کرایه، باقیمانده، ارزش کالا): پس‌زمینهٔ رنگی */
+#ou_price_n,
+#ou_remaining,
+#ou_price_1n,
+#ou_1remaining,
+#ou_arzeshe_kala
+{
+  background-color: #fff27a !important;
+  border: solid 1px #c9a800 !important;
+}
+
 #pdf_btn
 {
   position: absolute;
@@ -819,20 +830,21 @@ form .stamp
 #stamp_company_2
 {
   width: 180px;
+  opacity: 0.75;
 }
 
 /* نسخهٔ بالا: روی ضربدر زیر «مهر و امضاء شرکت» (بخش اول) */
 #stamp_company
 {
   left: 48px;
-  top: 592px;
+  top: 612px;
 }
 
 /* نسخهٔ پایین: روی ضربدر زیر «مهر و امضاء شرکت» (صورت حساب) */
 #stamp_company_2
 {
   left: 48px;
-  top: 1147px;
+  top: 1167px;
 }
 
 /* مهر مدیر فنی (مستطیلی) - محل فلش: سمت چپ مشخصات راننده دوم */
